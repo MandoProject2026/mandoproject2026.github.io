@@ -1,0 +1,33 @@
+/* Styles ausschließlich für das neue Heimkind-Projekt. */
+.hk-feature,.hk-page{--hk-gold:#e8bc69;--hk-bg:#0c0d10;--hk-fg:#f2eee6;--hk-muted:#b8b2a7;color:var(--hk-fg);font:16px/1.65 system-ui,Arial,sans-serif;box-sizing:border-box}
+.hk-feature *, .hk-page *{box-sizing:border-box}
+.hk-feature{max-width:1250px;margin:32px auto 44px;padding:0 24px;text-align:left}
+.hk-panel{display:grid;grid-template-columns:1.04fr 1fr;gap:32px;align-items:center;padding:24px;border:1px solid #6c522d;border-radius:16px;background:linear-gradient(130deg,#23201b,#101114 58%);box-shadow:0 18px 55px #0005}
+.hk-media{position:relative;overflow:hidden;border-radius:10px;aspect-ratio:16/9;background:radial-gradient(ellipse at 50% 20%,#55534f,#19191a 60%,#08090b);display:grid;place-items:center;isolation:isolate;border:1px solid #ffffff20}
+.hk-media video,.hk-media iframe,.hk-media>img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;border:0}
+.hk-media [hidden],.hk-feature [hidden],.hk-page [hidden]{display:none!important}
+.hk-media .hk-fallback{text-align:center;padding:18px;color:#ded9ce;max-width:90%;font:italic 600 clamp(17px,2.4vw,27px)/1.4 Georgia,serif;text-shadow:0 1px 5px #000}
+.hk-media .hk-fallback small{display:block;color:#d0c8b7;font:normal 13px/1.6 system-ui;margin-top:12px;letter-spacing:.03em}
+.hk-overlay{position:absolute;bottom:10px;right:10px;z-index:2;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.hk-feature h2,.hk-page h1,.hk-page h2{color:var(--hk-gold);font-family:Georgia,'Times New Roman',serif;line-height:1.12;margin:7px 0 16px;font-weight:700;letter-spacing:0;text-transform:none}
+.hk-feature h2{font-size:clamp(30px,4vw,55px)}.hk-page h1{font-size:clamp(38px,6vw,78px)}.hk-page h2{font-size:clamp(24px,3vw,34px)}
+.hk-eyebrow{color:var(--hk-gold);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:700;margin:0 0 10px}
+.hk-feature p,.hk-page p{margin:0 0 15px}.hk-quote{font:italic 22px/1.4 Georgia,serif;color:#f2eee6}.hk-muted{color:var(--hk-muted)}
+.hk-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:19px;align-items:center}
+.hk-button{appearance:none;display:inline-flex;align-items:center;justify-content:center;text-decoration:none!important;min-height:44px;padding:9px 16px;border:1px solid var(--hk-gold);border-radius:7px;background:transparent;color:var(--hk-gold)!important;font:700 14px/1.35 system-ui;cursor:pointer;text-align:center}
+.hk-button:hover,.hk-button:focus-visible{outline:2px solid #fff;outline-offset:3px}.hk-button.hk-primary{background:var(--hk-gold);color:#111!important}.hk-overlay .hk-button{background:#111d;color:#fff!important;border-color:#fff8;padding:5px 9px;min-height:38px;font-size:12px}
+.hk-countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:420px;margin:8px 0 18px}
+.hk-time{border:1px solid #675232;background:#0c0d10;border-radius:7px;text-align:center;padding:9px 2px;color:var(--hk-gold);min-width:0}.hk-time strong{display:block;font:700 clamp(20px,3vw,32px)/1.2 Georgia,serif;font-variant-numeric:tabular-nums}.hk-time span{font-size:11px;color:var(--hk-muted)}
+.hk-page{max-width:1000px;margin:0 auto;padding:38px 24px 70px}.hk-page .hk-media{margin:24px 0 18px}.hk-page .hk-countdown{margin:10px 0 24px}.hk-story{border-top:1px solid #6c522d;margin-top:42px;padding-top:30px;max-width:760px}.hk-story p{font-size:18px}.hk-nav-link{color:#e8bc69!important}.hk-share-status{min-height:1.6em;font-size:13px;color:var(--hk-muted)}
+@media(max-width:800px){.hk-panel{grid-template-columns:1fr;gap:20px;padding:16px}.hk-feature{margin:20px auto 28px;padding:0 16px}.hk-page{padding:24px 16px 48px}.hk-countdown{max-width:100%}} 
+@media(prefers-reduced-motion:reduce){.hk-feature *, .hk-page *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Das Original ist 9:16. Nichts abschneiden oder verzerren. */
+.hk-panel{grid-template-columns:minmax(0,0.82fr) minmax(0,1.18fr)}
+.hk-panel .hk-media,.hk-page .hk-media{aspect-ratio:9/16;width:min(100%,272px);margin:0 auto}
+.hk-page .hk-media{width:min(100%,330px);margin:24px auto}
+.hk-page .hk-media.hk-wide-player{aspect-ratio:16/9;width:100%}
+.hk-media .hk-overlay{left:6px;right:6px;justify-content:center}
+@media(max-width:800px){.hk-panel{grid-template-columns:1fr}.hk-panel>div:last-child{grid-row:1}.hk-panel .hk-media{width:min(100%,268px)}}
+
+.hk-greeting,.hk-next{max-width:1200px;margin:20px auto;padding:18px 24px;text-align:center;border:1px solid #6c522d;border-radius:12px;background:#1a1918;color:#e8bc69}.hk-greeting strong{font-family:Georgia,serif;font-size:clamp(20px,3vw,30px)}.hk-next a{color:#e8bc69}.hk-next h3{margin:5px 0;color:#e8bc69;font:700 29px Georgia,serif}
